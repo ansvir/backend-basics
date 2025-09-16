@@ -1,0 +1,9 @@
+rootProject.name = 'backend-basics'
+
+// Include OOP subprojects
+include 'topics:oop:solid:s'
+include 'topics:oop:solid:o'
+include 'topics:oop:solid:l'
+include 'topics:oop:solid:i'
+include 'topics:oop:solid:d'
+

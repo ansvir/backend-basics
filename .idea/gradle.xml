@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="GradleSettings">
+    <option name="linkedExternalProjectsSettings">
+      <GradleProjectSettings>
+        <option name="externalProjectPath" value="$PROJECT_DIR$" />
+        <option name="gradleHome" value="" />
+        <option name="modules">
+          <set>
+            <option value="$PROJECT_DIR$" />
+            <option value="$PROJECT_DIR$/topics" />
+            <option value="$PROJECT_DIR$/topics/oop" />
+            <option value="$PROJECT_DIR$/topics/oop/solid" />
+            <option value="$PROJECT_DIR$/topics/oop/solid/d" />
+            <option value="$PROJECT_DIR$/topics/oop/solid/i" />
+            <option value="$PROJECT_DIR$/topics/oop/solid/l" />
+            <option value="$PROJECT_DIR$/topics/oop/solid/o" />
+            <option value="$PROJECT_DIR$/topics/oop/solid/s" />
+          </set>
+        </option>
+      </GradleProjectSettings>
+    </option>
+  </component>
+</project>

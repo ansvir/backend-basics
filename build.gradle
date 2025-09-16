@@ -1,0 +1,11 @@
+subprojects {
+    apply plugin: 'java'
+    repositories {
+        mavenCentral()
+    }
+    sourceCompatibility = JavaVersion.VERSION_24
+    targetCompatibility = JavaVersion.VERSION_24
+}
+
+group = 'com.ansvir'
+version = '1.0-SNAPSHOT'
