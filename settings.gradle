@@ -7,3 +7,9 @@ include 'topics:oop:solid:l'
 include 'topics:oop:solid:i'
 include 'topics:oop:solid:d'
 
+// Include GOF subprojects
+include 'topics:oop:gof:creational:singleton'
+include 'topics:oop:gof:creational:prototype'
+include 'topics:oop:gof:creational:builder'
+include 'topics:oop:gof:creational:factory-method'
+include 'topics:oop:gof:creational:abstract-factory'
